@@ -13,7 +13,7 @@ export function Header() {
           <i />
           <i />
         </span>
-        <span>Joshua Escriba</span>
+        <span>Apps for Musicians</span>
       </Link>
       <nav aria-label="Main navigation">
         <Link href="/#apps">Apps</Link>
@@ -28,7 +28,7 @@ export function Footer() {
     <footer className="site-footer">
       <div>
         <span className="footer-title">Independent apps for musicians.</span>
-        <span>Designed and built by Joshua Escriba.</span>
+        <span>Thoughtful tools for making, learning, and living with music.</span>
       </div>
       <div className="footer-links">
         <Link href="/#apps">All apps</Link>

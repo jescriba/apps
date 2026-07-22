@@ -3,12 +3,12 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://jescriba.github.io/apps"),
-  title: { default: "Joshua Escriba — Apps for Musicians", template: "%s — Joshua Escriba" },
+  title: { default: "Apps for Musicians", template: "%s — Apps for Musicians" },
   description:
     "Independent Apple apps for making, learning, and living with music.",
   icons: { icon: "/apps/favicon.png", shortcut: "/apps/favicon.png" },
   openGraph: {
-    title: "Joshua Escriba — Apps for Musicians",
+    title: "Apps for Musicians",
     description: "Independent Apple apps for making, learning, and living with music.",
     type: "website",
     images: [
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
         url: "/apps/og.png",
         width: 1536,
         height: 1024,
-        alt: "Apps for musicians by Joshua Escriba",
+        alt: "Apps for musicians",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Joshua Escriba — Apps for Musicians",
+    title: "Apps for Musicians",
     description: "Independent Apple apps for making, learning, and living with music.",
     images: ["/apps/og.png"],
   },

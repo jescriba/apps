@@ -1,6 +1,6 @@
 # Apps
 
-The public home for Joshua Escriba’s independent Apple apps:
+The public home for a collection of independent Apple apps:
 
 - [MetronomePal](https://jescriba.github.io/apps/metronome-pal/)
 - [Piano Pal Plus](https://jescriba.github.io/apps/piano-pal-plus/)

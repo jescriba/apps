@@ -65,8 +65,8 @@ export default async function PrivacyPage({ params }: Props) {
           <div>
             <h2>Contact</h2>
             <p>
-              Questions about this privacy policy can be sent to{" "}
-              <a href={`mailto:${supportEmail}`}>{supportEmail}</a>.
+              Questions about this privacy policy can be sent through{" "}
+              <a href={`mailto:${supportEmail}`}>email support</a>.
             </p>
           </div>
         </section>
