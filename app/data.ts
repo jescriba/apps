@@ -256,5 +256,5 @@ export function getApp(slug: string) {
   return apps.find((app) => app.slug === slug);
 }
 
-export const supportEmail = "escribirajoshua@gmail.com";
+export const supportEmail = "tropicalfogstudios@gmail.com";
 export const lastUpdated = "July 22, 2026";
