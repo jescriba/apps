@@ -28,7 +28,7 @@ export function Footer() {
     <footer className="site-footer">
       <div>
         <span className="footer-title">Independent apps for musicians.</span>
-        <span>Thoughtful tools for making, learning, and living with music.</span>
+        <span>Designed and built by Joshua Escribano.</span>
       </div>
       <div className="footer-links">
         <Link href="/#apps">All apps</Link>
