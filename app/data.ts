@@ -198,7 +198,8 @@ export const apps: AppInfo[] = [
       "An iPad home for sheet music—import PDFs, scan paper, annotate with Apple Pencil, organize your library, and perform with focus.",
     platform: "iPad",
     accent: "gold",
-    availability: "Coming to the App Store",
+    appStoreUrl: "https://apps.apple.com/app/id6793662901",
+    availability: "Available on the App Store",
     features: [
       "PDF import and multipage camera scanning",
       "Apple Pencil annotation with undo and redo",
