@@ -251,6 +251,68 @@ export const apps: AppInfo[] = [
       },
     ],
   },
+  {
+    slug: "replay-pal",
+    name: "ReplayPal",
+    shortName: "ReplayPal",
+    eyebrow: "Learn by ear",
+    headline: "Slow it down. Loop it. Make it yours.",
+    description:
+      "A focused practice companion for recording or importing audio, slowing passages without changing pitch, and learning one section at a time.",
+    platform: "iPhone & iPad",
+    accent: "green",
+    availability: "Coming to the App Store",
+    features: [
+      "Record lessons and musical ideas or import audio files",
+      "Slow playback while preserving the original pitch",
+      "Loop passages and organize recordings with sections and notes",
+      "Trim recordings, save passages, and share audio or ReplayPal files",
+    ],
+    faq: [
+      {
+        question: "Can I import an existing recording?",
+        answer:
+          "Yes. Import a compatible audio file from Files or another app, then add sections, notes, and practice loops inside ReplayPal.",
+      },
+      {
+        question: "Does changing the speed also change the pitch?",
+        answer:
+          "No. ReplayPal can slow playback while preserving the recording’s original pitch, so notes stay familiar while you practice at a comfortable tempo.",
+      },
+      {
+        question: "Where are my recordings stored?",
+        answer:
+          "Recordings, sections, and notes are stored locally on your device. ReplayPal does not currently provide automatic cloud sync, so share anything you want to move to another device or keep elsewhere.",
+      },
+      {
+        question: "Can I share a passage with someone else?",
+        answer:
+          "Yes. Share audio on its own, or send a ReplayPal file that includes the audio together with its section names, timestamps, and notes.",
+      },
+    ],
+    privacy: [
+      {
+        heading: "Data collection",
+        body: "ReplayPal does not collect, sell, or transmit personal information to the developer. The app contains no advertising, third-party analytics SDKs, or developer-operated network service.",
+      },
+      {
+        heading: "Recordings and practice data",
+        body: "Your recordings, imported audio, section names, timestamps, notes, and preferences are stored locally on your device. The developer cannot access this content.",
+      },
+      {
+        heading: "Microphone access",
+        body: "ReplayPal requests microphone access only when you choose to make a recording. Recorded audio is saved to your local library and is not sent to the developer.",
+      },
+      {
+        heading: "Imports and exports",
+        body: "Audio or ReplayPal files enter or leave the app only when you choose to import, export, or share them using destinations available on your device.",
+      },
+      {
+        heading: "Apple services",
+        body: "Apple may process App Store activity and device diagnostics according to your Apple settings and Apple’s privacy policy. Any diagnostic information Apple makes available to the developer is used only to improve reliability.",
+      },
+    ],
+  },
 ];
 
 export function getApp(slug: string) {
@@ -258,4 +320,4 @@ export function getApp(slug: string) {
 }
 
 export const supportEmail = "tropicalfogstudios@gmail.com";
-export const lastUpdated = "July 22, 2026";
+export const lastUpdated = "September 18, 2026";

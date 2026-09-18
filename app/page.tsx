@@ -18,7 +18,7 @@ export default function Home() {
             Explore the collection <span aria-hidden="true">↓</span>
           </a>
         </div>
-        <div className="hero-orbit" aria-label="Four app icons">
+        <div className="hero-orbit" aria-label={`${apps.length} app icons`}>
           {apps.map((app, index) => (
             <Link
               className={`orbit-icon orbit-icon-${index + 1}`}

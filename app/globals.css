@@ -8,6 +8,7 @@
   --blue: #3294d6;
   --coral: #df825a;
   --gold: #c88a28;
+  --green: #14775f;
   --accent: var(--violet);
   --accent-soft: #ece9ff;
   --radius-lg: 36px;
@@ -240,9 +241,10 @@ h3 {
 }
 
 .orbit-icon-1 { left: 50%; top: 0; }
-.orbit-icon-2 { left: 100%; top: 50%; }
-.orbit-icon-3 { left: 50%; top: 100%; }
-.orbit-icon-4 { left: 0; top: 50%; }
+.orbit-icon-2 { left: 97.6%; top: 34.5%; }
+.orbit-icon-3 { left: 79.4%; top: 90.5%; }
+.orbit-icon-4 { left: 20.6%; top: 90.5%; }
+.orbit-icon-5 { left: 2.4%; top: 34.5%; }
 
 .app-icon {
   object-fit: cover;
@@ -308,6 +310,7 @@ h3 {
 .accent-blue { --accent: var(--blue); --accent-soft: #e4f3fb; }
 .accent-coral { --accent: var(--coral); --accent-soft: #fae9df; }
 .accent-gold { --accent: var(--gold); --accent-soft: #f5ead6; }
+.accent-green { --accent: var(--green); --accent-soft: #e1f2eb; }
 
 .card-heading,
 .card-actions,
@@ -370,7 +373,8 @@ h3 {
 }
 
 .card-art-metronome-pal img,
-.card-art-folio img {
+.card-art-folio img,
+.card-art-replay-pal img {
   object-position: center 18%;
 }
 
@@ -487,7 +491,8 @@ h3 {
 }
 
 .accent-violet .app-hero-art img,
-.accent-gold .app-hero-art img {
+.accent-gold .app-hero-art img,
+.accent-green .app-hero-art img {
   object-position: center 16%;
 }
 
@@ -539,7 +544,8 @@ h3 {
 }
 
 .accent-violet .screenshot-section img,
-.accent-gold .screenshot-section img { object-position: center top; }
+.accent-gold .screenshot-section img,
+.accent-green .screenshot-section img { object-position: center top; }
 
 .help-callout,
 .contact-card {
