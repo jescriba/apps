@@ -261,7 +261,8 @@ export const apps: AppInfo[] = [
       "A focused practice companion for recording or importing audio, slowing passages without changing pitch, and learning one section at a time.",
     platform: "iPhone & iPad",
     accent: "green",
-    availability: "Coming to the App Store",
+    appStoreUrl: "https://apps.apple.com/app/id6813233319",
+    availability: "Available on the App Store",
     features: [
       "Record lessons and musical ideas or import audio files",
       "Slow playback while preserving the original pitch",
